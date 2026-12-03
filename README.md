@@ -1,11 +1,7 @@
 # Hi, I'm João Paulo Oliveira
 
-🚀 **Frontend Developer | React • Next.js • TypeScript • Tailwind CSS | Building modern, responsive and accessible web experiences | Open to opportunities.**  
+🚀 **Desenvolvedor focado na construção de interfaces modernas, responsivas e aplicações web com React, Next.js e TypeScript.**  
 🇧🇷 Brazil
-
----
-
-## 🌐 Where to find me
 
 <p align="left">
   <a href="https://github.com/joaopaulocrr">
@@ -14,10 +10,9 @@
   <a href="https://instagram.com/jp.correntina">
     <img src="https://img.shields.io/badge/Instagram-@JPCORRENTINA-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
   </a>
-  <a href="https://www.tiktok.com/@jpdev80">
-    <img src="https://img.shields.io/badge/TikTok-@JPDEV80-000000?style=for-the-badge&logo=tiktok" />
-  </a>
-  
+  <a href="https://www.linkedin.com/in/dev-joao-paulo/">
+  <img src="https://img.shields.io/badge/LinkedIn-João_Paulo-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
 </p>
 
 ---
