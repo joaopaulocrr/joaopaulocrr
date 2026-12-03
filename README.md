@@ -1,11 +1,7 @@
-# Hello 👋, I'm João Paulo Oliveira
+# Hi, I'm João Paulo Oliveira
 
-🚀 **Frontend Developer in training | JavaScript | React**  
+🚀 **Frontend Developer | React • Next.js • TypeScript • Tailwind CSS | Building modern, responsive and accessible web experiences | Open to opportunities.**  
 🇧🇷 Brazil
-
-I'm currently studying **JavaScript, React and TypeScript** and looking for my **first opportunity as a Junior Frontend Developer**.
-
-I enjoy building real projects to improve my skills and deepen my understanding of modern web development.
 
 ---
 
@@ -26,16 +22,6 @@ I enjoy building real projects to improve my skills and deepen my understanding 
 
 ---
 
-## 🎯 Goals
-
-- Get my first job as a **Junior Developer**
-- Build real-world projects
-- Keep learning and improving every day
-
-
-⭐ Always open to learning, collaboration and new opportunities
-
----
 
 ## 📌 Featured Projects
 
@@ -48,29 +34,24 @@ The main objective was to train logic and improve concepts in React, Typescript 
 
 ---
 
-## 🛠️ Technologies
+## 🛠️ Tech Stack
 
 ![JavaScript](https://img.shields.io/badge/JavaScript-FFD43B?style=for-the-badge&logo=javascript&logoColor=000)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript)
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react)
-
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
 ![Styled Components](https://img.shields.io/badge/Styled--Components-DB7093?style=for-the-badge&logo=styled-components)
+![Motion](https://img.shields.io/badge/Motion-FFF42B?style=for-the-badge&logo=framer&logoColor=black)
+![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel)
 
 ### ## 📚 Currently Learning
 
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel)
 ![Insomnia](https://img.shields.io/badge/Insomnia-5849BE?style=for-the-badge&logo=insomnia)
-![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma)
 
 ---
 
-## 🚀 Philosophy
-
-> _"Code is not just about solving problems.  
-> It's about building solutions that scale, last, and generate real value."_
-
----
 🤝 Always open to collaboration and learning opportunities..
